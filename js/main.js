@@ -345,17 +345,6 @@
     tl.from('.hero__title .w > span', { yPercent: 110, duration: 1.3, stagger: 0.09 })
       .from('[data-hero-fade]', { y: 16, opacity: 0, duration: 1, stagger: 0.08 }, 0.35);
 
-    // Hero: fica fixo e encolhe como um cartão sobre o fundo preto (referência: menzzo.com.br)
-    const heroPin = document.querySelector('[data-hero-pin]');
-    const heroCard = document.querySelector('[data-hero-card]');
-    if (heroPin && heroCard) {
-      const hmm = gsap.matchMedia();
-      hmm.add({ big: '(min-width: 861px)', small: '(max-width: 860px)' }, (ctx) => {
-        gsap.timeline({ scrollTrigger: { trigger: heroPin, start: 'top top', end: '+=100%', pin: true, scrub: 0.6, anticipatePin: 1, invalidateOnRefresh: true } })
-          .to(heroCard, { scale: ctx.conditions.big ? 0.7 : 0.84, borderRadius: ctx.conditions.big ? 32 : 22, ease: 'power1.inOut' });
-      });
-    }
-
     // Hero: o notebook abre com o scroll (a tampa sobe e a tela "acorda")
     const laptop = document.querySelector('[data-laptop]');
     if (laptop) {
