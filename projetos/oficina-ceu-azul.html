@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sistema de gestão Oficina Céu Azul — Joilson Junior</title>
+  <meta name="description" content="Estudo de caso: sistema de gestão para oficina mecânica com ordens de serviço, clientes, veículos, estoque e painel financeiro, desenvolvido em React 19.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Oficina Céu Azul — Estudo de caso">
+  <meta property="og:description" content="Sistema de gestão para oficina mecânica.">
+  <meta property="og:image" content="../assets/images/og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="nav" data-nav>
+    <div class="wrap nav__inner">
+      <a class="brand" href="../index.html" aria-label="Joilson Junior, início"><span class="brand__mark" aria-hidden="true">JJ</span><span>Joilson Junior</span></a>
+      <nav class="nav__links nav__links--case" aria-label="Principal">
+        <a class="btn" href="../index.html#contato">Falar comigo <span class="arrow" aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="wrap">
+        <a class="case-back" href="../index.html#oficina" data-transition><span class="arrow" aria-hidden="true">←</span> Todos os projetos</a>
+        <p class="eyebrow"><span class="idx">02</span> Sistema de gestão</p>
+        <h1 class="case-title" id="case-title" data-split>Oficina<br>Céu Azul</h1>
+        <p class="case-lead">Um sistema para a oficina mecânica <strong>controlar a operação inteira</strong>: ordens de serviço, clientes, veículos, estoque e financeiro.</p>
+        <dl class="case-meta">
+          <div><dt>Tipo</dt><dd>Sistema de gestão sob medida</dd></div>
+          <div><dt>Minha participação</dt><dd>Design de interface e desenvolvimento</dd></div>
+          <div><dt>Stack</dt><dd>React 19</dd></div>
+          <div><dt>No ar</dt><dd><a href="https://gestao.oficinaceuazul.com.br/login" target="_blank" rel="noopener">Acesso do sistema ↗</a></dd></div>
+        </dl>
+      </div>
+      <div class="wrap case-cover">
+        <div class="frame" data-clip><img src="../assets/images/oficina-gestao.webp" width="1600" height="732" alt="Painel financeiro do sistema com receitas, despesas, lucro acumulado, margem e evolução mensal." fetchpriority="high"></div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="case-block" aria-labelledby="b1">
+        <h2 id="b1"><span class="eyebrow">O problema</span>Uma oficina tem muitas pontas soltas.</h2>
+        <div class="prose">
+          <p>Ordens de serviço, cadastro de clientes e veículos, peças em estoque e o caixa do mês precisavam de <strong>um lugar só</strong>, com informação confiável para decidir.</p>
+        </div>
+      </section>
+
+      <section class="case-block" aria-labelledby="b2">
+        <h2 id="b2"><span class="eyebrow">A solução</span>Um painel para a rotina e para o caixa.</h2>
+        <div class="prose">
+          <p>O sistema centraliza o controle da oficina e abre com um <strong>painel financeiro</strong> por mês e ano: receitas, despesas, lucro acumulado, margem de lucro e a evolução mensal em regime de caixa.</p>
+          <p>A navegação lateral leva direto a cada área, com tema claro e escuro.</p>
+        </div>
+      </section>
+
+      <section class="case-block" aria-labelledby="b3">
+        <h2 id="b3"><span class="eyebrow">Funcionalidades</span>O que o sistema cobre.</h2>
+        <ul class="feature-list">
+          <li><b>Ordens de serviço</b><span>Controle das ordens da oficina.</span></li>
+          <li><b>Clientes e veículos</b><span>Cadastro centralizado.</span></li>
+          <li><b>Estoque</b><span>Controle das peças da oficina.</span></li>
+          <li><b>Painel financeiro</b><span>Receitas, despesas, lucro e margem por período.</span></li>
+          <li><b>Categorias e centros de custo</b><span>Organização das despesas e receitas.</span></li>
+          <li><b>Exportações</b><span>Dados prontos para fora do sistema.</span></li>
+          <li><b>Logs</b><span>Registro do que foi feito e por quem.</span></li>
+          <li><b>Usuários</b><span>Acessos com níveis de permissão.</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <a class="next-case wrap" href="agente-ia.html" data-transition>
+      <p class="eyebrow">Próximo projeto</p>
+      <b>Agentes de IA <span aria-hidden="true">→</span></b>
+    </a>
+    <div class="wrap"><footer class="footer"><span>© 2026 Joilson Junior</span><a href="../index.html#contato">Contato</a></footer></div>
+  </main>
+
+  <div class="curtain" aria-hidden="true" data-curtain></div>
+  <script src="../js/config.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
